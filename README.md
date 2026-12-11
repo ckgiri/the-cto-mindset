@@ -38,7 +38,7 @@ The central idea is simple: great technical skill helps you solve problems, but 
 
 ## About the Repository
 
-This repository is the official public reference space for **The CTO Mindset**. It can be used to keep book information, supporting resources, notes, and future supplementary material in one place.
+This repository is the official reference space for **The CTO Mindset**. It can be used to keep book information, supporting resources, notes, and future supplementary material in one place.
 
 ## Repository Information
 
